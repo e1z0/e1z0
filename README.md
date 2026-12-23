@@ -1,20 +1,28 @@
-## 👋 About Me
+# Justinas Kamarovas · e1z0
 
-Hi, I’m **Justinas K.** — also known as **[@e1z0](https://e1z0.net)** — a system administrator by trade and a developer by passion, with over **two decades** of hands-on experience in IT infrastructure and software engineering.
+**Independent Systems & AI Architect** · Lithuania
 
-- 🧰 I manage and automate **Linux systems**, **networking gear** (MikroTik, Cisco, pfSense/OPNsense), and **homelab environments**.
-- 🖥️ I develop software in **C** (for microcontrollers), **C#** (desktop apps), **Java** (Android), and **Golang**/**Swift** (new favorites).
-- 🌐 I build **backend tools**, **IoT systems**, and **deployment automation**, and also create **web apps** using **Core PHP**, **Laravel**, and **CodeIgniter**.
-- 💻 I write scripts in **Perl**, **Bash**, and **PHP**, tailoring solutions that are fast, efficient, and reliable.
-- 🔧 Always learning — currently focusing on **Golang** and **Swift** to enhance my development toolkit.
-- 🤝 Open to collaborating on projects that blend **infrastructure**, **automation**, and **clean software design**.
-- 📫 Contact: **e1z0@icloud.com**
+I run [EofNET](https://eofnet.lt/). I design and operate Linux and FreeBSD infrastructure, write software and connect AI agents to existing systems. I tend to be the person who gets called when the database, the network and the application are all reportedly fine.
 
-Let’s build things that just work — reliably, efficiently, and with purpose. 🚀
+[Portfolio](https://kamarovas.net/) · [Consulting](https://kamarovas.net/services) · [LinkedIn](https://www.linkedin.com/in/justinaskamarovas/) · [Engineering journal](https://e1z0.net/)
 
+## Tools I wanted on my own desk
 
+| Project | What I use it for |
+| --- | --- |
+| [SpeedPing](https://github.com/e1z0/SpeedPing) | Check latency, routes and throughput from one Go tool. |
+| [Switch SSH](https://github.com/e1z0/switch-ssh) | Back up configurations across vendors. Even getting a switch to print the whole file takes a few dialects. |
+| [Conan](https://github.com/e1z0/Conan) | Launch SSH, RDP or Winbox from a shared list of connections and notes. |
+| [Proxmox recovery notes](https://github.com/e1z0/Proxmox_Disaster_Recovery) | Work through a host that no longer boots normally. |
 
-<!---
-e1z0/e1z0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Other things I build and run
+
+- [AiCentral](https://aicentral.lt/en) lets me follow coding sessions across machines and see which ones need a decision. [AiBridge](https://aibridge.lt/) shows the customer support side of AI integration, with a shop demo in Lithuanian.
+- I run [Experimental Free Network](https://efn.lt/), a public Unix shell and Docker hosting service. Creating an account is easy. Keeping one user's experiment from becoming everyone else's problem is more interesting.
+- I built [SuperSync](https://kamarovas.net/projects/supersync) in Go and PostgreSQL. I use a chat client to test retries and a notes app to test conflicting offline edits.
+
+## Field notes
+
+[AnotherOS passed the test in software emulation. The Intel CPU disagreed.](https://kamarovas.net/thoughts/anotheros-activity-report-august-2026) I wrote up the segment selector bug and the change to my test setup.
+
+I take on freelance engineering work on hourly contracts. [Tell me what needs to change and what has to keep running.](mailto:justinas@kamarovas.net)
